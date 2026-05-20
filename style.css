@@ -1,0 +1,148 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  background-color: #f0f4f8;
+}
+
+.container {
+  display: flex;
+  width: 900px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  margin: 20px;
+}
+
+.left-panel {
+  width: 35%;
+  background-color: #253047;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.profile-pic {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-top: 10px;
+}
+
+.name {
+    color: white;
+}
+
+.job-title {
+  margin-top: -10px;
+  color: #ccc;
+}
+
+.contact-info {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin-top: 20px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+  color: white;
+  font-size: 16px;
+}
+
+.contact-item img {
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+  object-fit: contain;
+}
+
+
+.skills p {
+  margin: 15px 0 5px;
+  text-align: left;
+  color: white;
+}
+
+.bar {
+  height: 8px;
+  background-color: #ddd;
+  border-radius: 5px;
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.bar::after {
+  content: '';
+  height: 8px;
+  border-radius: 5px;
+  background-color: #4fb3d4;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.bar.photoshop::after { width: 80%; }
+.bar.dreamweaver::after { width: 65%; }
+.bar.illustrator::after { width: 90%; }
+.bar.java-css::after { width: 75%; }
+
+.stack-container {
+  position: relative;
+  left: 50%;
+  transform: translate(-50%);
+  width: 100px;
+  height: 100px;
+  margin-top: 40px;
+}
+
+.box1,
+.box2 {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box1 {
+  z-index: 1;
+}
+
+.box2 {
+  z-index: 2;
+  border-radius: 50%;
+  border: 4px solid #4fb3d4;
+}
+
+.right-panel {
+  width: 65%;
+  background-color: #fff;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+.right-panel section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #253047;
+  border-bottom: 2px solid #4fb3d4;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+p {
+  color: #444;
+  line-height: 1.6;
+}
